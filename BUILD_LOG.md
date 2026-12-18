@@ -27,5 +27,7 @@ Tests:
 Screenshots (1280×480 JPEG, all ≤256 KiB): 1-title, 2-table (both hands,
 costs/powers, life totals, intent, looms), 3-win, 4-lose.
 
-Repo: (filled after push)
-Commit: (filled after push)
+Repo: https://github.com/marzukymavlogig-cloud/batik-loom-dawn-cloth
+(public, About homepage = bounty URL, topic `makefun`)
+Game commit: 49d9d2abf88c7b3cc283e3d6c7ce69db0a9a2848 (this log's own
+commit follows it; bundle/submit is the coordinator's step, not done here)
